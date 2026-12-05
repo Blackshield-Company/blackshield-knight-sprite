@@ -2,18 +2,18 @@
 
 > *A sworn knight of the obsidian watch. Black heater, iron cross, blood plume, zero retreat.*
 
-The **Blackshield Knight** is the standard-bearer of [Blackshield Company](https://github.com/synthalorian) — the digital mercenary that stands between your data and the dark.
+The **Blackshield Knight** is the standard-bearer of [Blackshield Company](https://github.com/Blackshield-Company) — the digital mercenary that stands between your data and the dark.
 
 ## The Atlas
 
 | Asset | Size | Description |
 |---|---|---|
 | `spritesheet.png` | 1536×1872 | Full atlas, 8 cols × 9 rows of 192×208 frames |
-| `spritesheet.webp` | 1536×1872 | Same atlas, lossless WebP (2.5 KB — the compact field edition) |
+| `spritesheet.webp` | 1536×1872 | Same atlas, lossless WebP (about 9 KB — the compact field edition) |
 | `preview.png` | 1152×1872 | Contact sheet, all 9 states × 6 frames |
-| `closeup.png` | 768×832 | The money shot |
-| `banner.png` | 3520×688 | Idle row ×3, profile-ready banner on matte black |
-| `knight-card.gif` | 2048×2176 | The knight, framed — animated heraldic card: steel ring, dark gradient, idle loop with blade gleam. Built for profile READMEs, display ~500px |
+| `closeup.png` | 2328×848 | The money shot: idle, wave and jump peak at 4× |
+| `banner.png` | 576×208 | Idle row ×3, profile-ready banner on matte black |
+| `knight-card.gif` | 880×980 | The knight, framed — animated heraldic card: steel ring, dark gradient, idle loop with blade gleam. Built for profile READMEs, display ~500px |
 
 ### Animation Rows (6 frames each)
 
@@ -50,7 +50,7 @@ python3 gen_blackshield_knight.py
 
 The generator (`gen_blackshield_knight.py`) draws the knight on a 96×104 grid, scales it 2× nearest into the 192×208 frame, and bakes the atlas. The shield carries an iron cross: a cross pattée, blood on black, steel-edged, ends bowed in. Running strides, the blade sweeps on the wave row, and the jump leaves the ground. Re-run the script to regenerate every asset.
 
-`pet.json` carries the petdex metadata for the harness that runs it as a desktop companion.
+`pet.json` carries the petdex metadata for the harness that runs it as a desktop companion. The generator also writes `spritesheet.webp` and `pet.json` to `~/.hermes/pets/blackshield-knight/` and removes that pet's cached thumbnail, so run it with a different `HOME` if you only want the repo files.
 
 ## License
 
